@@ -1,5 +1,10 @@
-Parts:
-- Arduino Uno
-- TSL235R Light-to-Frequency Converter
-- Red LED
-- 220 Ohm Resistor
+# Parts:
+- Arduino Uno [$10]
+- TSL235R Light-to-Frequency Converter [$2.95]
+\t https://www.sparkfun.com/products/9768
+\t Datasheet: https://www.sparkfun.com/datasheets/Sensors/Imaging/TSL235R-LF.pdf
+- Red LED [found anywhere]
+- 220 Ohm Resistor [cheap]
+
+# Schematic
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/pulseMonitorSchematic.png)
