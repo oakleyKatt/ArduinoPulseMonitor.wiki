@@ -92,11 +92,167 @@ void loop(){
  * Higher frequency = more interrupts per period = higher pulse count
  */
 void PulseCount(){
-  //Incriment pulses count
+  //Increment pulses count
   pulses++;
 }
 ```
 
 # Data Formatting
+```
+/**
+  Author: Oakley Katterheinrich
+  Last Edited: 3/15/17
+  Processing Ver. 3.2.4
+*/
+
+//Allows the program to read values from serial
+import processing.serial.*;
+
+//The serial port used to retrieve measurement data from the Arduino
+Serial myPort;        
+
+//Counts the number of measurements retrieved from serial port
+int count;    
+
+//Writer object used to write to the data .txt file
+PrintWriter output;
+
+//Delay between the Arduino's measurements, make sure it is the same as the Arduino value
+int delay = 50;
+
+// User Interface
+int barWidth = 400, barHeight = 50;
+float loadbar;
+color barFilled = color(225, 0, 45);
+color barStroke = color(15, 0, 175);
+
+void setup () {
+  size(500,150);
+  //Initialize data counter
+  count = 0;
+  
+  //Creates a new file in the sketch folder and a Writer object to write to it
+  output = createWriter("pulseData50.txt");
+  
+  //Lists available serial ports, choose whichever your Arduino is using
+  println(Serial.list());
+  
+  //Open whichever port the Arduino is using, match the Arduino's bps rate (9600)
+  myPort = new Serial(this, Serial.list()[1], 9600);
+
+  //Wait to generate the serialEvent() until you get a new line
+  myPort.bufferUntil('\n');
+}
+
+void draw () { 
+}
+
+/**
+  Stops retrieving measurements from serial and closes/saves data .txt file
+*/
+void writePulseData(){
+  //Writes the remaining data to the file
+  output.flush();
+  //Closes the file
+  output.close(); 
+  //Ends the program
+  exit(); 
+}
+
+/**
+  Manual way to stop retrieving measurements and close data file. 
+  Press and key to call this method
+*/
+void keyPressed() {
+  //Writes the remaining data to the file
+  output.flush();
+  //Closes the file
+  output.close(); 
+  //Ends the program
+  exit(); 
+}
+
+/**
+  Retrieves measurement data from the Arduino via the serial port
+*/
+void serialEvent(Serial myPort){
+  //Retrieve the ASCII string from the serial port
+  String inString = myPort.readStringUntil('\n');
+
+  //Check to make sure the serial input has a value
+  if (inString != null) {
+    //Breaks input string into String array in case a space somehow made it into serial
+    String[] temp = split(inString, ' ');
+    //Write measurement data to its respective .txt file
+    output.println(float(temp[0]));
+    //Incriment data count
+    count++;
+    //Print data count and its respective measurement value to the console
+    println(count+": "+float(temp[0]));
+    //Once a full minute of data has been measured, the program closes the file
+    if(count*delay >= 60000){
+      writePulseData();
+    }
+  }
+}
+```
 
 # Data Processing
+```
+function [] = waver(filename)
+
+% load .txt file of provided 'filename'
+% file should list data vertically, with a new 
+% line separating every data point
+x = load(filename);
+
+% clean up signals from NaN values and outliers
+idx = find(isnan(x));
+x(idx) = [];
+x = x(x > 1000);
+x = x(x < 10000);
+
+% reduce noise w/ moving average filter
+%signal data after being filtered once
+smx0 = smooth(x);
+%signal data after being filtered twice
+smx1 = smooth(smx0);
+%any further noise reduction would result in loss
+%of signal data
+
+% adjust for baseline wander w/ difference method
+%original signal data w/ noise
+xd = diff(x);
+fx = smooth(xd);
+%signal data w/ some noise
+xd0 = diff(smx0);
+fx0 = smooth(xd0);
+%signal data w/ least amount of noise
+xd1 = diff(smx1);
+fx1 = smooth(xd1);
+
+% Display the results
+figure(1)
+%This data range allows for users to better see 
+%their pulse waveforms
+title('Data Range [0, 10] seconds')
+plot(1:200,fx(1:200),'y',1:200,fx0(1:200),'c',1:200,fx1(1:200),'b')
+legend('fx','fx0','fx1')
+
+figure(2)
+%This data is the full minute-long waveform
+title('Full Data Range [0, 60] seconds')
+plot(1:length(fx),fx,'y',1:length(fx0),fx0,'c',1:length(fx1),fx1,'b')
+legend('fx','fx0','fx1')
+
+% Each pulse has a peak in which the measured
+% light is highest- this represents the tail 
+% end of a pulse, when the blood is leaving
+bpm = length(findpeaks(fx1));
+
+fprintf('BPM: %d\n',bpm);
+
+% The final pulse waveform
+pulseWaveform = fx1;
+end
+```
