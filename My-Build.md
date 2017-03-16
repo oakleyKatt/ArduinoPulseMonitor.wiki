@@ -8,3 +8,7 @@
 
 # Schematic
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/schematic.png)
+
+# Final Product
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/IMG_2467.jpg)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/IMG_2468.jpg)
