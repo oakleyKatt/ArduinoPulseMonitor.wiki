@@ -264,4 +264,4 @@ Beats per minute (BPM)
 10 second waveform
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/10secWaveform.png)
 Full minute waveform
-![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/10secWaveform.png)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/fullWaveform.png)
