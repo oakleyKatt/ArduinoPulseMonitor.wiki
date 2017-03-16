@@ -256,3 +256,12 @@ fprintf('BPM: %d\n',bpm);
 pulseWaveform = fx1;
 end
 ```
+# Final Output
+## Command Window
+Beats per minute (BPM)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/Screen%20Shot%202017-03-16%20at%206.58.54%20PM.png)
+## Waveforms
+10 second waveform
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/10secWaveform.png)
+Full minute waveform
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/10secWaveform.png)
