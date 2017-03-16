@@ -9,7 +9,8 @@ https://github.com/firmata/processing/releases/tag/latest
 used for communication between Arduino and Processing program
 
 # Data Extraction
-```/**
+```
+/**
  * Author: Oakley Katterheinrich
  * Last Edited: 3/15/17
  * Arduino Ver. 1.6.7
@@ -93,7 +94,8 @@ void loop(){
 void PulseCount(){
   //Incriment pulses count
   pulses++;
-}```
+}
+```
 
 # Data Formatting
 
