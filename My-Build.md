@@ -7,4 +7,4 @@
 - 220 Ohm Resistor [cheap]
 
 # Schematic
-![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/pulseMonitorSchematic.png)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/schematic.png)
