@@ -17,7 +17,7 @@ The cyan waveform is the unfiltered signal, with 25 peaks; and the blue waveform
 ### Code
 **MATLAB**
 In the original Pulse Analysis code I used ```smooth()```                     [TO BE IMPLEMENTED]
-From the ![MATLAB Documentation](https://www.mathworks.com/help/curvefit/smooth.html), the function 
+From the [MATLAB Documentation](https://www.mathworks.com/help/curvefit/smooth.html), the function 
 ```
 yy = smooth(y)
 ``` 
@@ -30,3 +30,14 @@ yy(4) = (y(2) + y(3) + y(4) + y(5) + y(6))/5
 ...
 ```
 with a default **span** of 5.
+
+# Diff
+### Definition
+```diff()``` stands for **Differences and Approximate Derivatives**, which in more simpler terms means it calculates the difference between adjacent elements in a list. This is an important tool in Signal Processing, and for this project I used this function to remove **Baseline Wander**
+
+
+[INSERT PICTURE]
+
+
+
+which is common in ECG/EKG readings. Due to the **TSL235R**'s high sensitivity in light to frequency conversion, I wanted to account for the possibility of changes in ambient light. This, in effect, would cause would cause the **TSL235R** to output a higher **base** frequency on which the oscillating **pulse** frequency would "ride". Without accounting for possible **baseline wander**
