@@ -3,10 +3,6 @@ The signal processing in first version of this project was done in MATLAB, which
 ```smooth()```, ```diff()```, and ```findpeaks()```
 which I will break down and show how I translated them into Python.
 
-*All MATLAB code referenced on this page can be found in ```pulseAnalysisFunction.m```* [GitHub Path](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/Pulse_Analysis_Code/pulseAnalysisFunction.m)
-
-*All Python code referenced on this page can be found in ```math_methods.py```* [GitHub Path](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/Pulse_Analysis_Code/math_methods.py)
-
 
 # Smooth
 ### Definition
@@ -58,3 +54,10 @@ Y = [X(2)-X(1) X(3)-X(2) ... X(m)-X(m-1)]
 
 # Findpeaks
 ### Definition
+
+
+
+## References
+*My MATLAB code referenced on this page can be found in ```pulseAnalysisFunction.m```* [GitHub Path](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/Pulse_Analysis_Code/pulseAnalysisFunction.m)
+
+*My Python code referenced on this page can be found in ```math_methods.py```* [GitHub Path](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/Pulse_Analysis_Code/math_methods.py)
