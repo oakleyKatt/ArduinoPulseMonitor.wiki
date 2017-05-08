@@ -1,24 +1,24 @@
 ### **Home Page**  
 * [[Home]]
 
-**Demo**
+### **Demo**
 * [[Demo]]
 
-**Getting Started**  
+### **Getting Started**  
 * [[Hardware]]   
 * [[Software]]
 
-**My Build**
+### **My Build**
 * [[My Build]]
 
 ### **Code**  
 **Arduino**
 * [[Sensor Interface]]
-* [[Raspberry Pi Zero]]
+**Raspberry Pi Zero**
 * [[Signal Processing]]
 * [[File Manager]]
 * [[TKinter GUI]]
 
-**Resources:**
+### **Resources:**
 * [[Contributions]]
 * [[Links]]
