@@ -1,0 +1,2 @@
+## Sensor Interface
+A key aspect of this project is creating an environment in which software can seemlessly interact with data transmitted from the hardware. In this case: the interaction between the **Arduino** and the **TSL235R- Light to Frequency Converter**. 
