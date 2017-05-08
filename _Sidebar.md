@@ -1,4 +1,4 @@
-**Home Page**  
+### **Home Page**  
 * [[Home]]
 
 **Demo**
@@ -11,8 +11,8 @@
 **My Build**
 * [[My Build]]
 
-**Code**  
-*Arduino*
+### **Code**  
+**Arduino**
 * [[Sensor Interface]]
 * [[Raspberry Pi Zero]]
 * [[Signal Processing]]
