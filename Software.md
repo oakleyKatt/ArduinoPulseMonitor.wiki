@@ -12,3 +12,6 @@ python 2.7
 TKinter
 os
 
+## Arduino
+install firmata library
+once you upload ```singleDelayLFT-rpi.ino``` onto the Arduino board, it's plug-n-play from there.
