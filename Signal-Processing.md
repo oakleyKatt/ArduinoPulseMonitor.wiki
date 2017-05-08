@@ -40,4 +40,21 @@ with a default **span** of 5.
 
 
 
-which is common in ECG/EKG readings. Due to the **TSL235R**'s high sensitivity in light to frequency conversion, I wanted to account for the possibility of changes in ambient light. This, in effect, would cause would cause the **TSL235R** to output a higher **base** frequency on which the oscillating **pulse** frequency would "ride". Without accounting for possible **baseline wander**
+which is common in ECG/EKG readings. Due to the **TSL235R**'s high sensitivity in light to frequency conversion, I wanted to account for the possibility of changes in ambient light. This, in effect, would cause would cause the **TSL235R** to output a higher **base** frequency on which the oscillating **pulse** frequency would "ride". Without accounting for possible **baseline wander**, analyzing and displaying the pulse waveform would be hindered severely.
+
+### Code
+**MATLAB**
+[brief description]
+From the [MATLAB Documentation](https://www.mathworks.com/help/matlab/ref/diff.html), the function 
+```
+Y = diff(X)
+``` 
+for vector ```X``` of length ```m```, returning a vector ```Y``` of length ```m-1```, is defined as
+```
+Y = [X(2)-X(1) X(3)-X(2) ... X(m)-X(m-1)]
+```
+
+
+
+# Findpeaks
+### Definition
