@@ -61,3 +61,6 @@ A 220-Ohm resistor is needed for the Red LED, which will act as the source of li
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/finger_splint2.jpg)
 I soldered all the connections except the actual connections to the Arduino's GPIO, then secured the TSL235R and LED to the finger splint with black electrical tape (which also helps absorb ambient light).
 
+# Put it all together!
+Connect the Arduino to the RPi Zero via USB and you are set to move onto the [SOFTWARE](https://github.com/oakleyKatt/ArduinoPulseMonitor/wiki/Software)!
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/final_build1.jpg)
