@@ -1,4 +1,4 @@
-## Setting up the Raspberry Pi Zero
+## Setting up the Raspberry Pi Zero 
 There are no special installation or configuration stuffs needed for this project, so I won't get into the play-by-play of setting up the Pi. I just did a plain boot on NOOBS operating system, which can be downloaded from the Adafruit website. I will, however, link the fantastic [Raspberry Pi NOOBS](https://www.raspberrypi.org/help/noobs-setup/2/) setup guide on the RPi website- it is very useful. 
 Now onto some **Libraries** you'll need to install on the Pi for this project...
 
