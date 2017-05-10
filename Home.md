@@ -1,4 +1,5 @@
-# Arduino Pulse Monitor Wiki
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/ekg.gif)
+# DIY Pulse Monitor Wiki
 
 This project interfaces a Raspberry Pi Zero, Arduino, Python GUI, and TSL235R Light-to-Frequency Converter to create a DIY pulse monitor! 
 
