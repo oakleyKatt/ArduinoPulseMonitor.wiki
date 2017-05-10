@@ -2,13 +2,13 @@ There are two main hardware components: **Arduino** and **Raspberry Pi Zero**, t
 
 # RPi zero
 ## Parts
-### 5V 1A power supply
-Powers the RPi Zero
+### 5V 1A **MICRO-USB** power supply
+Powers the RPi Zero.
 ### [Mini HDMI to HDMI Adapter/Cord](https://www.amazon.com/gp/product/B014I8UEGY/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
 Used to display the Pi's user interface. I prefer HDMI but any display and adapter that interfaces with the RPi Zero will work.
 ### [USB 2.0 A Female to Micro B Male Adapter](https://www.amazon.com/gp/product/B01735VBCK/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
 The RPi Zero only has one USB port available for peripherals. So I bought an adapter then hooked up the below USB Port hub to it.
-### Hi-Speed USB 2.0 4-Port Hub
+### [Hi-Speed USB 2.0 4-Port Hub](https://www.amazon.com/AmazonBasics-4-Port-USB-2-0-Ultra-Mini/dp/B003M0NURK/ref=sr_1_3?ie=UTF8&qid=1494457252&sr=8-3&keywords=4-port+usb+2.0)
 The use of three USB ports is necessary for this project, I used the fourth port for a Wifi-Adapter. If you are using a Raspberry Pi 2-3 then you won't need this, as they come with 4-USB Ports.
 ### [USB Mouse](https://www.amazon.com/Logitech-Wireless-Mouse-M185-910-002225/dp/B004YAVF8I/ref=sr_1_6?s=electronics&ie=UTF8&qid=1494457183&sr=1-6&keywords=wireless+mouse) + [Keyboard](https://www.amazon.com/gp/product/B009UZQTT2/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
 To program and interact with the Project's GUI
