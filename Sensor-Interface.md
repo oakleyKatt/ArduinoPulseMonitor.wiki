@@ -2,8 +2,12 @@
 A key aspect of this project is creating an environment in which software can seamlessly interact with data transmitted from the hardware. In this case: the interaction between the **Arduino** and the **TSL235R- Light to Frequency Converter**. I will be covering both the **Hardware** and **Software** aspects of this Interface.
 
 # Hardware
-The connection between the **Arduino** and the **TSL235R** is very straight forward. 
-
+I described how to connect the **Arduino** and **TSL235R** on the [Getting Started- Hardware](https://github.com/oakleyKatt/ArduinoPulseMonitor/wiki/Hardware) page of the wiki, so feel free to reference that for more details.
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/TSL235R_pins.png)
+But essentially you just need to connect:
+- TSL235R Ground (GND) pin --> Arduino GND
+- TSL235R Power (VCC) pin --> Arduino 5V
+- TSL235R Data (OUT) pin --> Arduino Digital Pin 2
 
 
 # Software
