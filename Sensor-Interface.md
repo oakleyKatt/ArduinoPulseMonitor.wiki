@@ -101,3 +101,6 @@ Once the data is transmitted, ```pulses``` is reset
 }
 ```
 and the program waits for the allotted buffer period, as to allow for ```pulses``` to properly accumulate the measurements taken by the TSL235R.
+
+## Source Code
+You can find the above Arduino code [here](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/singleDelayLFT-rpi.ino)
