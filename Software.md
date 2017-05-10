@@ -12,8 +12,11 @@ sudo apt-get install python-matplotlib
 
 ## Pre-installed
 Since NOOBS already comes pre-installed with lots of programming goodies, you won't need install any other libraries. But I still wanted to include a list of links for some main libraries I use in this project:
+
 [Python 2.7](https://www.python.org/download/releases/2.7/)
+
 [TKinter](https://wiki.python.org/moin/TkInter)
+
 [os](https://docs.python.org/2/library/os.html)
 
 ## Arduino
