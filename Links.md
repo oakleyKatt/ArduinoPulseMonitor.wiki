@@ -20,3 +20,6 @@ http://effbot.org/tkinterbook/
 
 ### Helpful TKinter Youtube tutorial:
 https://www.youtube.com/watch?v=-nmzq3xiZ6I
+
+### How Pulse Monitors Work (Image)
+https://www.howequipmentworks.com/pulse_oximeter/
