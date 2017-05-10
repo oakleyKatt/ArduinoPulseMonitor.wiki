@@ -13,5 +13,4 @@ TKinter
 os
 
 ## Arduino
-install firmata library
-once you upload ```singleDelayLFT-rpi.ino``` onto the Arduino board, it's plug-n-play from there.
+There are no external libraries you need to install on the Arduino, so once you upload ```singleDelayLFT-rpi.ino``` onto the Arduino board, it's plug-n-play from there.
