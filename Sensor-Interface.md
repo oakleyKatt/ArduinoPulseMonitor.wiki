@@ -18,22 +18,30 @@ Firstly, **Pin Definitions**
 ```
 Very straightforward, nothing out of the ordinary.
 Now setting up the variables which will log the measurements from the TSL235R. First is the time interval between prints to ```Serial```
+
 ```
 //Number of milliseconds between printing, and reseting each light frequency measurement
 int period = 50;
 ```
+
 This simply provides the Arduino with a 50 millisecond *buffer* period to increment and print the frequency ```pulses``` created by the TSL235R's square wave output
+
 ```
 //Holds number of pulses from TSL235R, equivalent to frequency
 volatile long pulses = 0;
 ```
+
 *```pulses``` must be declared as a ```volatile``` variable so that it's value can change when triggered by an interrupt.*
 The measurement data is then stored in ```pulseString``` (after the allotted buffer period) that will be sent through ```Serial```
+
 ```
 //Used to print pulses to Serial
 char pulseString[50] = {0};
 ```
+
 In ```setup()``` we need to initialize ```Serial```
+
+```
 void setup() {
 
   //Configure the serial port
