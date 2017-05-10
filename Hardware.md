@@ -25,7 +25,21 @@ Wires
 
 ## Connections
 The main component of this is the TSL235R, and luckily interfacing with it is fairly simple. It has three pins that plug directly into the Arduino
+
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/TSL235R_pins.png)
+
 The out pin outputs a Square-wave (50% duty cycle) as the converted frequency. This will be used to measure the amount of light the blood in a finger absorbs- which fluctuates with the pumping of blood:
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/conc_absorb.gif)
 [Source](https://www.howequipmentworks.com/pulse_oximeter/)
+A 220-Ohm resistor is needed for the Red LED, which will act as the source of light for our pulse readings.
+
+### Arduino Pins
+**Schematic**
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/arduino_schematic.png)
+
+### Finger Splint
+**My Final Product**
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/finger_splint0.jpg)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/finger_splint1.jpg)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/finger_splint2.jpg)
+I soldered all the connections except the actual connections to the Arduino's GPIO, then secured the TSL235R and LED to the finger splint with black electrical tape (which also helps absorb ambient light).
