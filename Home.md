@@ -1,6 +1,8 @@
 # Arduino Pulse Monitor Wiki
 
+This project interfaces a Raspberry Pi Zero, Arduino, Python GUI, and TSL235R Light-to-Frequency Converter to create a DIY pulse monitor! 
 
-I created the project because I'm in hospitals a lot and I think the finger clip pulse monitors are interesting. Since they cost ~$100 commercially, I wanted to make a cheaper one. So I made one that cost me $3 (I already owned an Arduino Uno, which brings the cost to $13)
+I created the project because of my huge fascination with Biomedical Signals, and how technology finds ways to unlock hidden meaning within (seemingly) mundane things. Growing up I was in hospitals a lot and I always thought the finger clip pulse monitor was fascinating, and once I realized I could make it- I didn't hesitate. Doing some research, I found that each unit costs ~$100 commercially, so I knew I could make a cheaper one. I already had an Arduino and Raspberry Pi Zero, so the project ended up costing me a total of $3.
 
-Hope you enjoy. 
+Hope you enjoy.
+
