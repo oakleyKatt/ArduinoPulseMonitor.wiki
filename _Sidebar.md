@@ -8,9 +8,6 @@
 * [[Hardware]]   
 * [[Software]]
 
-### **My Build**
-* [[My Build]]
-
 ### **Code**  
 **Arduino**
 * [[Sensor Interface]]
