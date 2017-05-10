@@ -14,7 +14,7 @@ This frame handles the input of patient data, as well as the saving and access o
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/left_frame_gui_map.png)
 ### Enter Patient Name
 This is an ```Entry``` box that takes string inputs and edits a ```StringVar``` connected to it. In this case, it updates the ```patient_name``` String variable, who's value can be accessed as so
-``
+```
 # Returns value
 patient_name.get()
 # Sets value
