@@ -7,9 +7,13 @@ https://www.raspberrypi.org/
 https://docs.python.org/2.7/
 
 ### Helpful [Mathworks](https://www.mathworks.com/help/index.html) Documentation
+
 [Smooth Function](https://www.mathworks.com/help/curvefit/smooth.html)
+
 [Diff Function](https://www.mathworks.com/help/matlab/ref/diff.html)
+
 [Findpeaks Function](https://www.mathworks.com/help/signal/ref/findpeaks.html)
+
 
 ### Great Tkinter API guide:
 http://effbot.org/tkinterbook/
