@@ -43,3 +43,10 @@ A 220-Ohm resistor is needed for the Red LED, which will act as the source of li
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/finger_splint1.jpg)
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/finger_splint2.jpg)
 I soldered all the connections except the actual connections to the Arduino's GPIO, then secured the TSL235R and LED to the finger splint with black electrical tape (which also helps absorb ambient light).
+
+# Put it all together!
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/final_build0.jpg)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/final_build1.jpg)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/final_build2.jpg)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/final_build3.jpg)
+Future improvements would include a case to put it all in (which would help with the cord management). The case would (preferably) have a built-in monitor and a keyboard+mouse combination. 
