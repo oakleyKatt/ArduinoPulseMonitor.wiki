@@ -3,6 +3,7 @@ A key aspect of this project is creating an environment in which software can se
 
 # Hardware
 I described how to connect the **Arduino** and **TSL235R** on the [Getting Started- Hardware](https://github.com/oakleyKatt/ArduinoPulseMonitor/wiki/Hardware) page of the wiki, so feel free to reference that for more details.
+
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/TSL235R_pins.png)
 But essentially you just need to connect:
 - TSL235R Ground (GND) pin --> Arduino GND
