@@ -18,12 +18,24 @@ Just plug everything I listed (above) into the RPi Zero and the setup on this en
 
 # Arduino Uno
 ## Parts
-USB 2.0 A Male to B Male
-TSL235R Light-to-Frequency Converter
-Red LED
-220-Ohm Resistor
-Finger splint
-Wires
+### USB 2.0 A Male to B Male
+Standard power cable that comes with the Arduino
+
+### [TSL235R Light-to-Frequency Converter](https://www.sparkfun.com/products/9768)
+Very cheap and effective component, used to detect the changes in light intensity as it travels through a finger.
+
+### Red LED
+Light source used when measuring pulse.
+
+### 220-Ohm Resistor
+So the LED doesn't bust.
+
+### Finger splint
+Houses the TSL235R and LED, also designed to hold fingers in place- so I utilized this to reduce on user error during the pulse measurement period.
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/finger_splint_part.JPG)
+
+### Wires
+Used to connect the TSL235R and Red LED to the Arduino.
 
 ## Connections
 The main component of this is the TSL235R, and luckily interfacing with it is fairly simple. It has three pins that plug directly into the Arduino
