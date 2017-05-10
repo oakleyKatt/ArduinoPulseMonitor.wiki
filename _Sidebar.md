@@ -21,5 +21,4 @@
 * [[TKinter GUI]]
 
 ### **Resources:**
-* [[Contributions]]
 * [[Links]]
