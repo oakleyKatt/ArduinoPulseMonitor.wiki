@@ -1,6 +1,7 @@
 There are two main hardware components: **Arduino** and **Raspberry Pi Zero**, that I will cover. I will list the parts needed in each part, and what connections to make.
 
 # RPi zero
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/rpi_zero_part.png)
 ## Parts
 ### 5V 1A **MICRO-USB** power supply
 Powers the RPi Zero.
@@ -17,6 +18,7 @@ To program and interact with the Project's GUI
 Just plug everything I listed (above) into the RPi Zero and the setup on this end is good. Next onto the Arduino!
 
 # Arduino Uno
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/arduino_uno_part.jpg)
 ## Parts
 ### USB 2.0 A Male to B Male
 Standard power cable that comes with the Arduino
