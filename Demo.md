@@ -3,4 +3,4 @@ Below I have a link to a short demo video hosted on my student Youtube channel:
 
 [Youtube Demo Link](https://www.youtube.com/watch?v=MsCAvW15OXU&feature=youtu.be)
 
-![](https://github.com/oakleyKatt/ArduinoPulseMonitor/tree/master/PulseMonitor-WikiImages/demo_video_image.png)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/demo_video_image.png)
