@@ -47,6 +47,7 @@ The main component of this is the TSL235R, and luckily interfacing with it is fa
 The out pin outputs a Square-wave (50% duty cycle) as the converted frequency. This will be used to measure the amount of light the blood in a finger absorbs- which fluctuates with the pumping of blood:
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/conc_absorb.gif)
 [Source](https://www.howequipmentworks.com/pulse_oximeter/)
+
 A 220-Ohm resistor is needed for the Red LED, which will act as the source of light for our pulse readings.
 
 ### Arduino Pins
