@@ -64,6 +64,7 @@ for vector ```X``` of length ```m```, returning a vector ```Y``` of length ```m-
 ```
 Y = [X(2)-X(1) X(3)-X(2) ... X(m)-X(m-1)]
 ```
+Which in plain terms simply means that the computed array ```Y``` is the difference between each adjacent element in the given array ```X```.
 I implemented this function in Python by iterating through the given n-length array from indices 0 to n-1
 ```
 for i in range(n-1):
@@ -73,7 +74,16 @@ And subtracting the next element by the current one.
 
 # Findpeaks
 ### Definition
-```findpeaks()``` finds the **local maxima** in a signal. This is especially useful in detecting individual pulses within a signal created by the flow of blood within a person's finger. There are many ways to implement a **local maxima** detection function, and MATLAB defined a ```local peak``` as a data point that is larger than it's two neighboring data points. I implemented the following function in Python by iterating through a given length-n signal array from index 1 to n-1
+```findpeaks()``` finds the **local maxima** in a signal. This is especially useful in detecting individual pulses within a signal created by the flow of blood within a person's finger. There are many ways to implement a **local maxima** detection function, and MATLAB defined a ```local peak``` as a data point that is larger than it's two neighboring data points. 
+### Code
+**MATLAB**
+[brief description]
+From the [MATLAB Documentation](https://www.mathworks.com/help/signal/ref/findpeaks.html), the function 
+```
+pks = findpeaks(data)
+```
+simply iterates through the ```data``` array, storing the values which fit the aforementioned ```peak``` criteria.
+I implemented the following function in Python by iterating through a given length-n signal array from index 1 to n-1
 ```
 for i in range(1,n-1):
 ```
@@ -83,6 +93,12 @@ then adding any data point ```x[i]``` that was greater than both it's neighbors 
     if x[i] > x[i-1] and x[i] > x[i+1]:
         ans.append(i)
 ```
+I used this method to count the number of ```peaks``` (or pulses) where in the signal data. I also wrote a small method for this called ```bpm()```, which takes the ```peaks``` found in the above function, as well as the ```sample_period```.
+The ```sample_period``` is the time interval in which the pulse measurements were taken (*typically 10, 20, 30,..., 60 seconds*), and is used to calculate the number of pulses, or "**B**eats **P**er **M**inute" (BPM). This was implemented as such
+```
+(len(peaks)*60)/sample_period
+```
+With ```len(peaks)``` returning the length of the ```peaks``` array (or number of beats), and mapping it to the standard minute long sample period.
 
 ## References
 *My MATLAB code referenced on this page can be found in ```pulseAnalysisFunction.m```* [GitHub Path](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/Pulse_Analysis_Code/pulseAnalysisFunction.m)
