@@ -1,15 +1,31 @@
+There are two main hardware components: **Arduino** and **Raspberry Pi Zero**, that I will cover. I will list the parts needed in each part, and what connections to make.
+
+# RPi zero
 ## Parts
+### 5V 1A power supply
+Powers the RPi Zero
+### Mini HDMI to HDMI Adapter/Cord
+Used to display the Pi's user interface
+### Hi-Speed USB 2.0 4-Port Hub
+The use of three USB ports is necessary for this project, I used the fourth port for a Wifi-Adapter 
+### USB Mouse + Keyboard
+To program and interact with the Project's GUI
 
-##RPi zero
-5V 1A power supply
-mini HDMI to HDMI converter
-Hi-Speed USB 2.0 4-Port Hub
-USB Mouse + Keyboard
-##Arduino Uno
-USB to ___USB cord (the blue one I have)
-LTF sensor
-LED
-resistor
-wires
+## Connections
+Just plug everything I listed (above) into the RPi Zero and the setup on this end is good. Next onto the Arduino!
+
+# Arduino Uno
+## Parts
+USB 2.0 A Male to B Male
+TSL235R Light-to-Frequency Converter
+Red LED
+220-Ohm Resistor
 Finger splint
+Wires
 
+## Connections
+The main component of this is the TSL235R, and luckily interfacing with it is fairly simple. It has three pins that plug directly into the Arduino
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/TSL235R_pins.png)
+The out pin outputs a Square-wave (50% duty cycle) as the converted frequency. This will be used to measure the amount of light the blood in a finger absorbs- which fluctuates with the pumping of blood:
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/conc_absorb.gif)
+[Source](https://www.howequipmentworks.com/pulse_oximeter/)
