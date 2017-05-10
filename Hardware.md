@@ -5,9 +5,9 @@ There are two main hardware components: **Arduino** and **Raspberry Pi Zero**, t
 ### 5V 1A power supply
 Powers the RPi Zero
 ### Mini HDMI to HDMI Adapter/Cord
-Used to display the Pi's user interface
+Used to display the Pi's user interface. I prefer HDMI but any display and adapter that interfaces with the RPi Zero will work. 
 ### Hi-Speed USB 2.0 4-Port Hub
-The use of three USB ports is necessary for this project, I used the fourth port for a Wifi-Adapter 
+The use of three USB ports is necessary for this project, I used the fourth port for a Wifi-Adapter. If you are using a Raspberry Pi 2-3 then you won't need this, as they come with 4-USB Ports.
 ### USB Mouse + Keyboard
 To program and interact with the Project's GUI
 
