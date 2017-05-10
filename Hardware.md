@@ -1,7 +1,7 @@
 There are two main hardware components: **Arduino** and **Raspberry Pi Zero**, that I will cover. I will list the parts needed in each part, and what connections to make.
 
 # RPi zero
-![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/rpi_zero_part.png)
+![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/rpi_zero_parts.png)
 ## Parts
 ### 5V 1A **MICRO-USB** power supply
 Powers the RPi Zero.
