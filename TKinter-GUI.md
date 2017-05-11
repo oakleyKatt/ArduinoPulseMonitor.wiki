@@ -87,4 +87,4 @@ patient_pulse_data = pulse_analysis(patient_waveform_raw, sample_period.get())
 which returns a ```pulse_data``` object containing all relevant pulse data for the patient. This data is formatted into the various elements within the GUI to display the patient's pulse waveform and BPM.
 
 
-*All code referenced on this page can be found [here](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/functionality-committed-final/pulse_monitor_GUI_wholepage.py)
+*All code referenced on this page can be found [here](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/functionality-committed-final/pulse_monitor_GUI_wholepage.py)*
