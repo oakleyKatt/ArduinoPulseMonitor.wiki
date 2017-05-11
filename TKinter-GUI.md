@@ -3,10 +3,15 @@ Tkinter is a GUI (Graphical User Interface) module in the standard library for P
 
 # GUI Element Map
 This is what the GUI looks like when you first boot up the program
+
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/gui_start_image.png)
+
 and once you input user data, measurements, etc.
+
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/gui_patient_image.png)
+
 The GUI is split into two ```frames```: **Left Frame** and **Right Frame** as indicated below
+
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/left_frame_right_frame_map.png)
 
 ## Left Frame
