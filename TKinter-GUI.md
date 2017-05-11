@@ -16,7 +16,9 @@ The GUI is split into two ```frames```: **Left Frame** and **Right Frame** as in
 
 ## Left Frame
 This frame handles the input of patient data, as well as the saving and access of it. I'll go through the elements (left to right) and say what they do within the functionality of the program
+
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/left_frame_gui_map.png)
+
 ### Enter Patient Name
 This is an ```Entry``` box that takes string inputs and edits a ```StringVar``` connected to it. In this case, it updates the ```patient_name``` String variable, who's value can be accessed as so
 ```
@@ -36,7 +38,9 @@ This button calls ```start_measure_button_func()``` which checks if the ```patie
 
 ### Load Patient Option Menu and Load Button
 When clicked, the ```None``` button reveals a drop-down menu containing a list of all Patient directories.
+
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/drop_down_menu.png)
+
 Once a name is clicked, the Load button will be set to active and if clicked will load the Patient waveform, name, and BPM onto the GUI. The Option menu is linked to ```load_plot_var``` which is a String variable that stores the current word being displayed on the drop-down menu. The Load button calls ```load_plot_button_func()``` which calls the ```File Manager``` to load the patient data, and then updates the displayed information.
 
 ### Save Patient Data
@@ -44,6 +48,7 @@ The last elements are a Save button and Entry box, which allow you to save a pat
 
 ## Right Frame
 This frame is used to display the patient's waveform, and allows user input to navigate it.
+
 ![](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/PulseMonitor-WikiImages/right_frame_gui_map.png)
 
 ### Plot
