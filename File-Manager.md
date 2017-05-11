@@ -137,3 +137,5 @@ The last bit of functionality from within the ```file_manager``` class is it's `
         return 1
 ```
 This is utilized for maintaining patient files, checking name availability for new patients, and many other purposes in future builds.
+
+*All code referenced on this page can be found [here](https://github.com/oakleyKatt/ArduinoPulseMonitor/blob/master/functionality-committed-final/file_manager.py)*
